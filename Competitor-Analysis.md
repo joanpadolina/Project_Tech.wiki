@@ -121,7 +121,7 @@ Happn is een datingsapp die gebrukt maakt van jouw locatie. Je kan daarom andere
 
 Een datingsite vinden is niet makkelijk, er zijn zoveel tegenwoordig dat je niet weet waar je moet beginnen. Vooral wanneer je niet weet welke type je valt of wat je precies zoekt in iemand. Veel website zijn daarom betaald, ze willen voorkomen dat je een slechte ervaring gaat hebben daten. Zo worden ongewenste gedrag bij betaalde website verminderd. 
 
-Happn is daarom een leuke datingsapp waarbij je serieuze relatie kan beginnen. Dit komt omdat, het geen slechte reputatie heeft zoals tinder. Happn is ook een ijsbreken voor veel gebruikers omdat, je vaak kan beginnen met; volgens mijn kwam ik je net tegen. En het antwoord kan altijd goed of slecht zijn. Als de andere gebruiker ook zat op te letten dan.
+Happn is daarom een leuke datingsapp waarbij je serieuze relatie kan beginnen. Dit komt omdat, het geen slechte reputatie heeft zoals tinder. Happn is ook een ijsbreker voor veel gebruikers omdat, je vaak kan beginnen met; volgens mijn kwam ik je net tegen. En het antwoord kan altijd goed of slecht zijn. Als de andere gebruiker ook zat op te letten dan.
 En met happn zie je de persoon in het echt, en kan je moeilijk “gecatfished” worden.
 
 ## Jobstories
