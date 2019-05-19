@@ -4,19 +4,16 @@ Dit is een analyse op vier verschillende datingsite. De volgende punten behandel
 * Plus Punten
 * Min Punten
 
-***
 
 ## Dating websites
 Er zijn genoeg datingwebsite te vinden voor elke gebruikers op zoek naar een serieuze relatie. 
 Maar op deze pagina focusen we op de volgende;
-
+```
 1.	The inner circle
 2.	Tinder
 3.	Relatie planet
 4.	Happn
-
-***
-
+```
 ## The Inner Circle
 https://www.theinnercircle.co/
 
