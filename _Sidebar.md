@@ -5,9 +5,7 @@ Project Tech
 3. [Wireframes](https://github.com/joanpadolina/Project_Tech/wiki/Wireframes)
 4. [Usability Test](https://github.com/joanpadolina/Project_Tech/wiki/Usability-test)
 
-
 ***
-
 BackEnd
 
-4. [Linters](https://github.com/joanpadolina/Project_Tech/wiki/Lint(er))
+5. [Linters](https://github.com/joanpadolina/Project_Tech/wiki/Lint(er))
