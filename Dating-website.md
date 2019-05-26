@@ -28,18 +28,20 @@ Jongeren en jongvolwassenen (18 jaar tot en met 30 jaar)
 
 **Jobstories**
 
-1. Wanneer ik op de app een leuke date probeer te vinden, wil ik post van andere kunnen raten, zodat ik tijdens het matchen bezig blijft.
+1. Wanneer ik mij aanmeld op de app, wil ik een foto kunnen uploaden zodat, andere mijn kunnen zien tijdens het matchen.
 
-1. Wanneer ik aan het zoeken ben naar een date, wil ik kunnen zien wie mijn post leuk vind en met wie ik eventueel kan matchen, zodat ik op de hoogte ben van de aantal personen die mij grappig vinden.
+1. Wanneer ik op een profiel van persoon bekijk, wil ik kunnen zien wat zij leuk vinden, zodat ik overeenkomsten kan zien.
 
 1. Wanneer ik een match heb, wil ik met degene kunnen praten, zodat ik contact kan zoeken.
 
 1. Wanneer ik mij aanmeld op een datingapp, wil ik geen enquete invullen met mijn persoonlijke informatie, zodat de match niet alles al weet van mij.
 
-1. Wanneer ik een account heb gemaakt, wil ik alleen profielen zien van mensen in de buurt, zodat ik niet ver hoeft te reizen.
 
-1. Wanneer er voor mij een match is, wil ik een notificatie ontvangen, zodat ik op de hoogte blijft van wie er allemaal op de app zit.
+## Gekozen Jobstory
 
+>1. Wanneer ik mij aanmeld op de app, wil ik een foto kunnen uploaden zodat, andere mijn kunnen zien tijdens het >matchen.
 
+Conclusie
 
-
+Ik heb voor deze jobstory gekozen omdat, het toch van belang is te kunnen matchen met iemand die je aantrekkelijk vindt. Hoewel een date niet altijd om uiterlijk gaat kan je dit niet weglaten. Mijn concept is voor mensen die willen matchen op humor maar ook om persoonlijkheid. 
+[De vorm van je ogen vertelt vaak je persoonlijkheid.](https://www.powerofpositivity.com/shape-eyes-reveal-personality/) Er bestaan genoeg website die "voor entertainment" artikelen schrijven over bepaalde kenmerken. Dit wordt vaak gelezen en een verbintenis gemaakt. Het betekent niet dat je ze moet geloven, maar veel staan er voor open. Een foto van een persoon kan al veel vertellen daarom, vind ik het belangrijk dit niet uit te sluiten.
