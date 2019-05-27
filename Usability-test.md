@@ -3,11 +3,14 @@
 
 De app is bedoeld voor mensen die een partner zoeken om ervaringen mee te kunnen delen. Om dit vlekkeloos te laten gaan moet de app geen hinder veroorzaken tijden de interactie. Het doel van deze usability test is het vinden van insights waardoor de app optimaal gebruikt kan worden. 
 
-## Het doel
+## User Requirement List
 
-1.	Account aanmaken
-2.	Profiel foto uploaden
-3.	Match vinden 
+1. Account aanmaken
+1. Profiel bekijken en wijzigen
+1. Interactie met andere gebruiker
+1. Match vinden
+1. Foto uploaden
+
 
 ## Voor wie?
 De testpersonen zitten tussen de 18 en 30 jaar. Dit is een breed groep die vaak op internet entertainment zoeken. Dit kan op twitter zijn of 9gag. Maar tegenwoordig verschijnt het op de feed tijdens het scrollen. 
@@ -19,7 +22,7 @@ De test zal plaats vinden op een vertrouwde omgeving zoals, een huiskamer. Een d
 > 2.	Vind een match in de categorie: ‘Sarcastic’.
 > 3.	Ga naar je matches om te praten met ‘Joan’.
 > 4.	Registreer om daadwerkelijk te praten met ‘Joan’.
-> 5.	Ga ivp sarcasme terug naar de lijst waar alle categorieën stonden.
+> 5.	Ga i.v.p. sarcasme terug naar de lijst waar alle categorieën stonden.
 
 
 ## Vragen
