@@ -1,6 +1,6 @@
 # Inhoudsopgave
 
-> 1. Intro
+> 1. Introductie
 > 1. URL
 > 1. Doelgroep
 > 1. Taken
