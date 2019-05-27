@@ -121,19 +121,6 @@ Een datingsite vinden is niet makkelijk, er zijn zoveel tegenwoordig dat je niet
 Happn is daarom een leuke datingsapp waarbij je serieuze relatie kan beginnen. Dit komt omdat, het geen slechte reputatie heeft zoals tinder. Happn is ook een ijsbreker voor veel gebruikers omdat, je vaak kan beginnen met; volgens mijn kwam ik je net tegen. En het antwoord kan altijd goed of slecht zijn. Als de andere gebruiker ook zat op te letten dan.
 En met happn zie je de persoon in het echt, en kan je moeilijk “gecatfished” worden.
 
-## Jobstories
-
-* Wanneer ik op de app een leuke date probeer te vinden, wil ik mezelf kunnen vermaken door te lachen op de post van anderen, zodat ik tijdens het matchen bezig blijft.
-
-* Wanneer ik aan het zoeken ben naar een date, wil ik kunnen zien wie mijn post leuk vind en met wie ik eventueel kan matchen, zodat ik op de hoogte ben van de aantal personen die mij grappig vinden.
-
-* Wanneer ik op iemands profiel zit, wil ik op een toegankelijke manier in contact komen, zodat het ijs gebroken is voor de date zelf.
-
-* Wanneer ik op de app zit voor daten, wil ik op een veilige en betrouwbare manier kunnen inloggen, zodat ik weet dat mijn gegevens alleen gebruikt worden voor het matchen met andere.
-
-* Wanneer ik mij aanmeld op een datingapp, wil ik geen enquete invullen met mijn persoonlijke informatie, zodat de match niet alles al weet van mij.
-
-
 
 ***
 
