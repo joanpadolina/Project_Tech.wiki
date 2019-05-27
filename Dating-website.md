@@ -19,16 +19,22 @@ Tijdens het daten wil je natuurlijk kunnen praten en comfortabel voelen. Lachen 
 Jongeren en jongvolwassenen (18 jaar tot en met 30 jaar)
 
 **Persona**
-![](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/Persona%201.png)
+![](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/Persona_2.png)
 
 ## Branding
 ![](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/Branding.png)
 
-##  Branding toelichting
+Knoppen toelichting
+> Ik maak gebruik van ronde hoeken en ronde knoppen. Dit komt omdat uit onderzoek blijkt als de knop eruit ziet 
+als een knop, dan wordt hier op geklikt.
+
+![Brandingused](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/branding%20copy.png)
+
 
 
 
 > Logo is een hart die lacht. Mijn concept draait om humor en is daarom een gepaste logo.
+
 ![LogoJome](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/Logo/4x/Asset%207%404x.png)
 
 
