@@ -1,17 +1,34 @@
 
 # Jokes on Meme _(J.O.M.E)_
 
+# Inhoudsopgave
 
-# Doel
+1. Introductie
+1. Doel
+1. Persona
+1. Concept
+1. Moodboard
+1. Branding
+1. Jobstories
+1. Conclusie
+
+
+## Introductie
+
+In dit document bespreek ik hoe ik op het idee van JOME ben gekomen en leg is de ontwerp keuzes uit.
+
+
+## Doel
 Iemand vinden die dezelfde humor heeft. Lachen is een van de belangrijkste dingen die je moet kunnen met je partner. 
 
-# Doelgroep
+## Doelgroep
 Jongeren en jongvolwassenen (18 jaar tot en met 30 jaar)
 
 **Persona**
 ![](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/Persona_2.png)
 
-**Concept**
+## Concept
+
 Uit onderzoek blijkt dat mensen tussen deze leeftijd moeite hebben in het vinden van de juiste partners. Omdat een dating app al veel persoonlijk dingen vraagt over jou, willen ze met gelijkenissen koppelen. Dit kan goed uitpakken maar ook totaal niet. 
 Tijdens het daten wil je natuurlijk kunnen praten en comfortabel voelen. Lachen is daarom ook de grootste ijsbrekers die er zijn. Deze app zorgt ervoor dat degene met wie je gematched wordt niet iemand is die je met grappen kan beledigen of te ver gaan. 
 
