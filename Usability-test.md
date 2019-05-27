@@ -38,6 +38,9 @@ De test zal plaats vinden op een vertrouwde omgeving zoals, een huiskamer. Een d
 
 # Test uitkomst
 ![janno](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/usability/Janno%40300x.png)
+
+***
+
 ![Shaq](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/usability/Shaquille%40300x.png)
 
 ## Conclusie
