@@ -47,3 +47,4 @@ De feedback ging voornamelijk over de interactie en dat sommige links niet helem
 
 ![old](https://i.imgur.com/aAQBBfn.png)
 ![new](https://i.imgur.com/6xc4tas.png)
+
