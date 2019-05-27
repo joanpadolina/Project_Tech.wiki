@@ -7,7 +7,7 @@ Iemand vinden die dezelfde humor heeft. Lachen is een van de belangrijkste dinge
 	
 **Concept**
 Uit onderzoek blijkt dat mensen tussen deze leeftijd moeite hebben in het vinden van de juiste partners. Omdat een dating app al veel persoonlijk dingen vraagt over jou, willen ze met gelijkenissen koppelen. Dit kan goed uitpakken maar ook totaal niet. 
-Tijdens het daten wil je natuurlijk kunnen praten en comfortabel voelen. Lachen is daarom ook de grootste ijsbrekers die er zijn. Deze app zorgt ervoor dat degene met wie je gematched wordt niet iemand is die je met grappen kan beledigen of te ver g***aan. 
+Tijdens het daten wil je natuurlijk kunnen praten en comfortabel voelen. Lachen is daarom ook de grootste ijsbrekers die er zijn. Deze app zorgt ervoor dat degene met wie je gematched wordt niet iemand is die je met grappen kan beledigen of te ver gaan. 
 
 
 
@@ -24,6 +24,12 @@ Jongeren en jongvolwassenen (18 jaar tot en met 30 jaar)
 ## Branding
 ![](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/Branding.png)
 
+##  Branding toelichting
+
+
+
+> Logo is een hart die lacht. Mijn concept draait om humor en is daarom een gepaste logo.
+![LogoJome](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/Logo/4x/Asset%207%404x.png)
 
 
 **Jobstories**
