@@ -15,11 +15,11 @@ De test zal plaats vinden op een vertrouwde omgeving zoals, een huiskamer. Een d
 
 ## Taken
 
-1.	Probeer deze app uit.
-2.	Vind een match in de categorie: ‘Sarcastic’.
-3.	Ga naar je matches om te praten met ‘Joan’.
-4.	Registreer om daadwerkelijk te praten met ‘Joan’.
-5.	Ga ivp sarcasme terug naar de lijst waar alle categorieën stonden.
+> 1.	Probeer deze app uit.
+> 2.	Vind een match in de categorie: ‘Sarcastic’.
+> 3.	Ga naar je matches om te praten met ‘Joan’.
+> 4.	Registreer om daadwerkelijk te praten met ‘Joan’.
+> 5.	Ga ivp sarcasme terug naar de lijst waar alle categorieën stonden.
 
 
 ## Vragen
@@ -32,3 +32,15 @@ De test zal plaats vinden op een vertrouwde omgeving zoals, een huiskamer. Een d
 ### Verwachte uitkomst
 >Het matchen zal een moeilijk proces zijn omdat, liefde niet altijd alleen maar humor zal zijn. De test persoon >kan het concept verwarrend vinden als er niet uitgelegd wordt wat de diepgaande gedachtes erachter zit.
 
+
+# Test uitkomst
+![janno](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/usability/Janno%40300x.png)
+![Shaq](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/usability/Shaquille%40300x.png)
+
+## Conclusie
+
+Het testen was een uitdaging omdat, je van te voren moet uitleggen wat er wel doet en niet. Het concept uitleggen moest daarom ook uitgebreid aangezien het te abrupt gaat. Na het testen hadden ze testpersonen vragen en dit kon ik uitleggen met de visie die ik had voor de app. Na de verdere uitleg werd het concept wat duidelijker en makkelijk te begrijpen waarom sommige knoppen zo zijn. Omdat het een BackEnd project is, heb ik de interactie een beetje verwaarloosd. 
+De feedback ging voornamelijk over de interactie en dat sommige links niet helemaal aansluiten als ze erop geklikt hebben. Zo is het veranderen van de categorie niet te vinden. Dit heb ik duidelijker gemaakt na de test.
+
+![old](https://i.imgur.com/aAQBBfn.png)
+![new](https://i.imgur.com/6xc4tas.png)
