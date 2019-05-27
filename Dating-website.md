@@ -52,12 +52,20 @@ als een knop, dan wordt hier op geklikt.
 
 1. Wanneer ik mij aanmeld op een datingapp, wil ik geen enquete invullen met mijn persoonlijke informatie, zodat de match niet alles al weet van mij.
 
+1. Wanneer ik inlog, wil ik memes kunnen toevegen op mijn profiel, zodat andere kunnen zien wat ik grappig vind.
+
 
 ## Gekozen Jobstory
 
 >1. Wanneer ik mij aanmeld op de app, wil ik een foto kunnen uploaden zodat, andere mijn kunnen zien tijdens het matchen.
 
+>1. Wanneer ik inlog, wil ik memes kunnen toevegen op mijn profiel, zodat andere kunnen zien wat ik grappig vind.
+
+
+
 ## Conclusie
 
 Ik heb voor deze jobstory gekozen omdat, het toch van belang is te kunnen matchen met iemand die je aantrekkelijk vindt. Hoewel een date niet altijd om uiterlijk gaat kan je dit niet weglaten. Mijn concept is voor mensen die willen matchen op humor maar ook om persoonlijkheid. 
 [De vorm van je ogen vertelt vaak je persoonlijkheid.](https://www.powerofpositivity.com/shape-eyes-reveal-personality/) Er bestaan genoeg website die "voor entertainment" artikelen schrijven over bepaalde kenmerken. Dit wordt vaak gelezen en een verbintenis gemaakt. Het betekent niet dat je ze moet geloven, maar veel staan er voor open. Een foto van een persoon kan al veel vertellen daarom, vind ik het belangrijk dit niet uit te sluiten.
+
+Memes toevoegen aan je profiel geeft al aan wat je leuk of grappig vindt. Dit is voor de persoon die het bekijkt interessant om afgeleid te zijn want op een gegeven moment ben je niet meer bezig met een date zoeken maar zit je op iemands profiel te kijken naar wat wellicht grappig voor jouw is. Deze feature is dan een MEME API die random foto's ophaalt en plaats op jouw pagina.
