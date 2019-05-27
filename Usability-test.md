@@ -1,5 +1,14 @@
+# Inhoudsopgave
 
-# Introductie
+> 1. Intro
+> 1. URL
+> 1. Doelgroep
+> 1. Taken
+> 1. Vragen
+> 1. Testpersonen
+> 1. Conclusie
+
+## Introductie
 
 De app is bedoeld voor mensen die een partner zoeken om ervaringen mee te kunnen delen. Om dit vlekkeloos te laten gaan moet de app geen hinder veroorzaken tijden de interactie. Het doel van deze usability test is het vinden van insights waardoor de app optimaal gebruikt kan worden. 
 
@@ -18,18 +27,22 @@ De test zal plaats vinden op een vertrouwde omgeving zoals, een huiskamer. Een d
 
 ## Taken
 
-> 1.	Probeer deze app uit.
-> 2.	Vind een match in de categorie: ‘Sarcastic’.
-> 3.	Ga naar je matches om te praten met ‘Joan’.
-> 4.	Registreer om daadwerkelijk te praten met ‘Joan’.
-> 5.	Ga i.v.p. sarcasme terug naar de lijst waar alle categorieën stonden.
+**1.	Probeer deze app uit.**
+
+**1.	Vind een match in de categorie: ‘Sarcastic’.**
+
+**1.	Ga naar je matches om te praten met ‘Joan’.**
+
+**1.	Registreer om daadwerkelijk te praten met ‘Joan’.**
+
+**1.	Ga i.v.p. sarcasme terug naar de lijst waar alle categorieën stonden.**
 
 
 ## Vragen
 1.	Wat vind je het zoeken naar een match?
-2.	Hoe zou jij de categorie anders doen?
-3.	Zou jij op basis van humor daten?
-4.	Is de app overzichtelijk?
+1.	Hoe zou jij de categorie anders doen?
+1.	Zou jij op basis van humor daten?
+1.	Is de app overzichtelijk?
 
 
 ### Verwachte uitkomst
