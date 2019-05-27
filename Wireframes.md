@@ -1,3 +1,10 @@
+# Inhoudsopgave
+
+> 1. Sitemap
+> 1. LoFi
+> 1. HiFi
+
+
 # Website map
 De website bestaat uit drie onderdelen. 
 * **Chat**    // Here is where the loves happens.
