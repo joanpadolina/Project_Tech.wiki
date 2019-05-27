@@ -3,14 +3,14 @@
 
 # Inhoudsopgave
 
-1. Introductie
-1. Doel
-1. Persona
-1. Concept
-1. Moodboard
-1. Branding
-1. Jobstories
-1. Conclusie
+> 1. Introductie
+> 1. Doel
+> 1. Persona
+> 1. Concept
+> 1. Moodboard
+> 1. Branding
+> 1. Jobstories
+> 1. Conclusie
 
 
 ## Introductie
