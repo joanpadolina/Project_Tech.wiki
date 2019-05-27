@@ -1,4 +1,4 @@
-# Dating App
+
 # Jokes on Meme _(J.O.M.E)_
 
 
@@ -55,9 +55,9 @@ als een knop, dan wordt hier op geklikt.
 
 ## Gekozen Jobstory
 
->1. Wanneer ik mij aanmeld op de app, wil ik een foto kunnen uploaden zodat, andere mijn kunnen zien tijdens het >matchen.
+>1. Wanneer ik mij aanmeld op de app, wil ik een foto kunnen uploaden zodat, andere mijn kunnen zien tijdens het matchen.
 
-Conclusie
+## Conclusie
 
 Ik heb voor deze jobstory gekozen omdat, het toch van belang is te kunnen matchen met iemand die je aantrekkelijk vindt. Hoewel een date niet altijd om uiterlijk gaat kan je dit niet weglaten. Mijn concept is voor mensen die willen matchen op humor maar ook om persoonlijkheid. 
 [De vorm van je ogen vertelt vaak je persoonlijkheid.](https://www.powerofpositivity.com/shape-eyes-reveal-personality/) Er bestaan genoeg website die "voor entertainment" artikelen schrijven over bepaalde kenmerken. Dit wordt vaak gelezen en een verbintenis gemaakt. Het betekent niet dat je ze moet geloven, maar veel staan er voor open. Een foto van een persoon kan al veel vertellen daarom, vind ik het belangrijk dit niet uit te sluiten.
