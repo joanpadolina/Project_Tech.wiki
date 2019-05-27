@@ -17,5 +17,5 @@ inter tools
 
 ## Gebruikte lint
 
-Voor dit Project ga ik gebruik maken van **ESL-Lint** omdat dit mij is aangeraden en daarom verder in wil verdiepen. Het is voor handig vanwege de modificatie die je kan doen en het wordt goed onderhouden. Daarnaast is ESL-Lint het meest gedownloade linter van de linters.
+Voor dit Project ga ik gebruik maken van **ESL-Lint** omdat dit mij is aangeraden en daarom verder in wil verdiepen. Het is vooral handig vanwege de modificatie die je kan doen en omdat het goed wordt onderhouden. Daarnaast is ESL-Lint het meest gedownloade linter van de linters met **7,081,510** wekelijkse downloads.
 
