@@ -22,6 +22,10 @@ Jongeren en jongvolwassenen (18 jaar tot en met 30 jaar)
 ![](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/Persona_2.png)
 
 ## Branding
+
+> De app heb ik neutraal gehouden zodat je meer focus kan leggen om het matchen. Door de witte achtergrond met uitgelichte kleuren is er meer contrast in de app waardoor het prettig oogt.
+
+
 ![](https://github.com/joanpadolina/Project_Tech/blob/master/documentatie/Branding.png)
 
 Knoppen toelichting
