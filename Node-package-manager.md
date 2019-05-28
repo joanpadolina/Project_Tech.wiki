@@ -1,3 +1,5 @@
+
+
 # NPM
 _[wikipedia npm](https://en.wikipedia.org/wiki/Npm_(software))_
 
@@ -24,3 +26,15 @@ NPM is de grootse plek waar je allerlei pakketten kan instaleren en implementere
 > [MongoDB](https://www.mongodb.com/) de database je opslaat, ophaalt en verwijderd.
 
 > [Mongoose](https://www.npmjs.com/package/mongoose)
+
+
+## Terminal
+
+Dit project draait om het POST en Request. Om dit na te boosten wil je op een lokale manier te werk gaan. Via de terminal kan je een server aanzetten maar wel met de bepaalde installatie zoals express.
+Ik heb de terminal een klein beetje aangepast naar wat mij leuk lijkt om elke keer te zien als ik het opende. Super simpel maar effectief
+![Imgur](https://i.imgur.com/akcSmLd.png)
+
+## Templating
+
+Na de statische website was het tijd om de website dynamisch te maken. Dynamisch betekent bepaalde data die opgeslagen worden en opgehaald, in een html website plaatsen waardoor de website persoonlijker gemaakt kan worden.
+Deze template zijn in verschillende soorten en maten maar ik heb gekozen voor EJS (embeded javascript). Dit lijkt het meest op de standaard html en heeft een fijnere workflow voor mijn gevoel.
