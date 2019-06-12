@@ -1,0 +1,37 @@
+# Git Vs Github
+
+Het verschil tussen **git en github** is vrij moeilijk als je net begint met het leren van code. Ik dacht persoonlijk dat er geen verschil zal zijn en na het project besefte ik me dat ik toch naast lag. `Het project wordt lokaal opgestart` en kan allerlei aanpassingen toegevoegd worden zonder de website te vernielen. Wat Git vooral betekent is dat je op jouw computer je website laat draaien `zonder beveiliging of authenticatie`. Je slaat de database ook niet in een cloud op dus alles is binnen handbereik. 
+
+`Github werkt juist in een cloud waar iedereen in kan komen als ze toegang hebben.` Zo kan je makkelijker samen werken met verschillende personen. Waar github vooral omdraait is de manier hoe je verschillende vertakkingen kan maken voor een opdracht. De website wordt dan niet overladen met commits. Dit wordt pas aan het einde gedaan wanner de code zonder bugs werkt. 
+
+![GitvsGHub](https://i.imgur.com/I5ZVEGB.png)
+
+## Github desktop vs Terminal
+
+Aanpassing sturen naar git kan op verschillende manieren. 
+Zo heb je de vertrouwde terminal waar je hard codeert wat je met git wilt doen. Hiervoor zijn er verschillende commands waarbij je de terminal vertelt wat ie moet doen.
+
+Je hebt natuurlijk eindeloos aan commands die je kan leren, maar waarom zou je het leren als je ook een cheat-sheet hebt.
+
+[Cheat-Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
+![cheat](https://i.imgur.com/OWAr02v.png)
+
+`Meest voorkomende commands zijn het volgende:`
+
+> git clone // maak een kopie
+
+> git commit // plaats alle veranderingen naar git (maar voeg het nog niet toe)
+
+> git push // verander oude versie naar de nieuwe versie
+
+> git pull // haal de nieuwe versie op
+
+
+Ik vind de terminaal fijn werken maar koos er voor om Github Desktop te downloaden om een beter overzicht te krijgen van de actuele code. Je ziet veel duidelijk wat er veranderd is en hoe je alleen een commentaar te plaatsen van de verandering. Voor de rest is het een paar klikken weg van de pushen. Het werkt precies hetzelfde maar github desktop geeft je toch een beter visueel beeld van hoe en wat er veranderd is.
+Hoewel Atom bekend staat een goede connectie te hebben met Github (door zijn eigen github package) neemt het veel beeld in waardoor ik mijn editor niet optimaal kan gebruiken. De handigheid gebruik ik vaak om bepaalde veranderingen te committen. Het uiteindelijk push gaat vanuit de github Desktop
+
+![Githubdesk](https://i.imgur.com/YJBSs3h.png)
+
+
+_Bronnen:
+Wikipedia|education.github_
