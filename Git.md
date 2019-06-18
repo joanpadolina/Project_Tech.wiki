@@ -33,5 +33,16 @@ Hoewel Atom bekend staat een goede connectie te hebben met Github (door zijn eig
 ![Githubdesk](https://i.imgur.com/YJBSs3h.png)
 
 
+# Project Teamm Git • Github Desktop • Sourcetree
+
+Ik heb bij het team onderdeel vooral geleerd hoe je met git werkt. Het is veel zoeken en heb ook niet alle potentie gebruikt van git. Omdat ik zelf niet fijn vind om de terminal te gebruiken heb ik Sourcetree gebruikt en Github Desktop. Sourcetree liet de veranderingen zien waardoor ik weet hoever ik achter sta op sommige branches.
+![Sourcetree](https://i.imgur.com/Lb3FNaV.png)
+Met github desktop kan ik zien wat er precies veranderd is aan de code. Dit vind ik fijn omdat ik in details kan zien hoe en wat. 
+
+Omdat wij in het team hebben gezegd dat het beter is om bij elkaar te komen dan apart thuis te zitten hebben we daarom weinig gebruik gemaakt van de git potentie. Het issue inschieten is dan wel gelukt waardoor je een soort To-Do list krijgt als iets niet werkt. Bij het project tabblad is de bekende trellobord waardoor wij een lijstje konden maken van wat er gedaan moet worden. 
+De over flow van het team project samen met git ging wat moeilijker dan gedacht omdat het voor iedereen nieuw is. De hoogtepunten van git is, dat iedereen in zijn eigen branch werkte en pas **pushte** wanneer het gecontroleerd is met de conflicten.
+
+
+
 _Bronnen:
 Wikipedia|education.github_
