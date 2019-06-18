@@ -38,3 +38,16 @@ Ik heb de terminal een klein beetje aangepast naar wat mij leuk lijkt om elke ke
 
 Na de statische website was het tijd om de website dynamisch te maken. Dynamisch betekent bepaalde data die opgeslagen worden en opgehaald, in een html website plaatsen waardoor de website persoonlijker gemaakt kan worden.
 Deze template zijn in verschillende soorten en maten maar ik heb gekozen voor EJS (embeded javascript). Dit lijkt het meest op de standaard html en heeft een fijnere workflow voor mijn gevoel.
+Enige verschil is dat je javascript toevoeged met . **<% code here %>**
+```html
+<div class="user-prof">
+    <div class="prof-cont">
+      <% if (data.profilePic) { %>
+      <img src="<%= data.profilePic %>" alt="img">
+      <% } %>
+    </div>
+    <div><a href="/update">edit</a></div>
+    <div><a href="/logout">log out</a></div>
+  </div>
+
+```
