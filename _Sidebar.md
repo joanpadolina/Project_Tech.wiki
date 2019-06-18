@@ -10,5 +10,5 @@ BackEnd
 
 1.  [Linters](https://github.com/joanpadolina/Project_Tech/wiki/Lint(er))
 1.  [NPM](https://github.com/joanpadolina/Project_Tech/wiki/Node-package-manager)
-1.  [Git](https://github.com/joanpadolina/Project_Tech/wiki/Git)  
+1.  [Github](https://github.com/joanpadolina/Project_Tech/wiki/Git)  
 1.  [Code editor](https://github.com/joanpadolina/Project_Tech/wiki/Code-Editor)
