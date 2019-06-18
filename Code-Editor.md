@@ -16,6 +16,8 @@ Met atom heb ik verschillende packages gedownload om het mijn eigen te maken. So
 > * **ESL-lint**        // Analyseert JS en vind problemen in de code
 > * **Atom-icons**     // Geeft elke code zijn eigen icoontje. (extra package)
 
+## Screenshots van gedownloade tools 
+
 ### Color Picker
 ![Colorpicker](https://i.imgur.com/pU7Ezpq.png)
 
