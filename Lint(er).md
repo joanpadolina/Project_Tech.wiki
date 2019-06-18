@@ -32,4 +32,11 @@ Je kan er heel wat uithalen als het draait om de functionaliteit maar veel wijze
 
 Ik zit tussen JSHint en ESlint te twijfelen omdat ESLint te gevorderd is voor mijn doen. JSHint is basic en kan daar misschien wat mee maar ESLint wordt gebruikt door bijna iedereen en dat zou misschien met het team project botsen met elkaar.
 Voor dit Project ga ik gebruik maken van ESL-Lint omdat dit mij is aangeraden en daarom verder in wil verdiepen. Het is vooral handig vanwege de modificatie die je kan doen en omdat het goed wordt onderhouden. Daarnaast is ESL-Lint het meest gedownloade linter van de linters met 7,081,510 wekelijkse downloads.
+Om de linter te gebruiken op Atom heb je een nieuwe bestand nodig genaamd **.eslintrc**. Hierin plaats je de regels die wilt dat eslint uitvoert. Voor de gemakkelijkheid heb ik de standaar gepakt van ESlint en dat is:
+```
+{
+"extends": "eslint:recommended"
+}
+```
+
 ![npm](https://i.imgur.com/sCJTyzp.png)
