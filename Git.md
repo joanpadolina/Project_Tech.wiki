@@ -27,7 +27,7 @@ Je hebt natuurlijk eindeloos aan commands die je kan leren, maar waarom zou je h
 > git pull // haal de nieuwe versie op
 
 
-Ik vind de terminaal fijn werken maar koos er voor om Github Desktop te downloaden om een beter overzicht te krijgen van de actuele code. Je ziet veel duidelijk wat er veranderd is en hoe je alleen een commentaar te plaatsen van de verandering. Voor de rest is het een paar klikken weg van de pushen. Het werkt precies hetzelfde maar github desktop geeft je toch een beter visueel beeld van hoe en wat er veranderd is.
+Ik vind de terminal fijn werken maar koos er voor om Github Desktop te downloaden om een beter overzicht te krijgen van de actuele code. Je ziet veel duidelijk wat er veranderd is en hoe je alleen een commentaar te plaatsen van de verandering. Voor de rest is het een paar klikken weg van de pushen. Het werkt precies hetzelfde maar github desktop geeft je toch een beter visueel beeld van hoe en wat er veranderd is.
 Hoewel Atom bekend staat een goede connectie te hebben met Github (door zijn eigen github package) neemt het veel beeld in waardoor ik mijn editor niet optimaal kan gebruiken. De handigheid gebruik ik vaak om bepaalde veranderingen te committen. Het uiteindelijk push gaat vanuit de github Desktop
 
 ![Githubdesk](https://i.imgur.com/YJBSs3h.png)
