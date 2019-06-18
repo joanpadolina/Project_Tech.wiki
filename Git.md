@@ -32,6 +32,11 @@ Hoewel Atom bekend staat een goede connectie te hebben met Github (door zijn eig
 
 ![Githubdesk](https://i.imgur.com/YJBSs3h.png)
 
+## Wiki
+
+Om de voortgang te documenteren heeft Git een aparte tabblad die Wiki heet. Hier kan je het concept uitleggen van jou app maar ook onderzoek plaatsen die je gedaan hebt om uiteindelijk tot een conclusie te komen. Het fijne aan de wiki is dat er verschillende hoofdstukken gemaakt kunnen worden waardoor het meer overzichtelijk is. De wiki wordt geschreven in markdown en git heeft een eigen [cheat-sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) gemaakt die je kan gebruiken om het meer leesbaar te maken.
+
+![Wiki](https://i.imgur.com/rOMPs9Q.png)
 
 # Project Teamm Git • Github Desktop • Sourcetree
 
@@ -41,6 +46,8 @@ Met github desktop kan ik zien wat er precies veranderd is aan de code. Dit vind
 
 Omdat wij in het team hebben gezegd dat het beter is om bij elkaar te komen dan apart thuis te zitten hebben we daarom weinig gebruik gemaakt van de git potentie. Het issue inschieten is dan wel gelukt waardoor je een soort To-Do list krijgt als iets niet werkt. Bij het project tabblad is de bekende trellobord waardoor wij een lijstje konden maken van wat er gedaan moet worden. 
 De over flow van het team project samen met git ging wat moeilijker dan gedacht omdat het voor iedereen nieuw is. De hoogtepunten van git is, dat iedereen in zijn eigen branch werkte en pas **pushte** wanneer het gecontroleerd is met de conflicten.
+### Git Projects
+![Project](https://i.imgur.com/vpfAPxX.png)
 
 
 
